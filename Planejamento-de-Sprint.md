@@ -1,0 +1,468 @@
+### Atalhos:
+***
+[1ª Iteração]()
+
+[2ª Iteração]()
+
+[3ª Iteração]()
+### Histórico de revisões deste documento
+
+***
+<table>
+<thead>
+<tr><th>Data</th><th>Vers&atilde;o</th><th>Descri&ccedil;&atilde;o</th><th>Ator</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>04/10/2021</td>
+<td>0.1</td>
+<td>Planejamento da 1ª Iteração</td>
+<td></td>
+
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+
+</tr>
+</table>
+
+### 1ª Iteração
+
+***
+
+### Informações do Sprint
+
+***
+
+<table role="table">
+<thead>
+<tr>
+<th>Descrição</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data de início</td>
+<td></td>
+</tr>
+<tr>
+<td>Data de término</td>
+<td></td>
+</tr>
+<tr>
+<td>Total de pontos</td>
+<td></td>
+</tr>
+<tr>
+<td>Duração</td>
+<td></td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href=""></a></td>
+</tr>
+</tbody>
+</table>
+
+### Papéis
+
+***
+
+<table role="table">
+<thead>
+<tr>
+<th>Papel</th>
+<th>Nome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href=""></a></td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href=""></a></td>
+</tr>
+
+</tbody>
+</table>
+
+### História Planejada Do Sprint
+
+***
+
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Item do PB</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Atividade</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Issue</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Pontos</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Responsável</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Finalizado</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a
+                        href=""
+                    >
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+### Avaliação de Desempenho
+***
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Membro</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Desempenho</strong>
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p align="center">
+                    <strong>Avaliação</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href=""></a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+### Sprint Review
+***
+Planejado
+* 
+* 
+* 
+
+Implementado
+* 
+
+### Sprint Retrospective
+***
+Problemas:
+* 
+* 
+
+Ações:
+* 
+
+***
+
