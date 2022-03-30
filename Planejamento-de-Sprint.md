@@ -1,10 +1,7 @@
 ### Atalhos:
 
-[1ª Iteração]()
+[1ª Iteração](https://github.com/ES2-UFPI/Troca-Livros/wiki/Planejamento-de-Sprint#1iteracao)
 
-[2ª Iteração]()
-
-[3ª Iteração]()
 ### Histórico de revisões deste documento
 
 <table>
