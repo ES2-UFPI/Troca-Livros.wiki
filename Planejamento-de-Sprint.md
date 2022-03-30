@@ -196,8 +196,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="">
-                        -
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/5">
+                        #5
                     </a>
                 </p>
             </td>
@@ -230,8 +230,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="">
-                        -
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/6">
+                        #6
                     </a>
                 </p>
             </td>
@@ -264,8 +264,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="">
-                        -
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/7">
+                        #7
                     </a>
                 </p>
             </td>
@@ -298,8 +298,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="">
-                        -
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/8">
+                        #8
                     </a>
                 </p>
             </td>
@@ -332,8 +332,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="">
-                        -
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/9">
+                        #9
                     </a>
                 </p>
             </td>
@@ -366,8 +366,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="">
-                        -
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/10">
+                        #10
                     </a>
                 </p>
             </td>
