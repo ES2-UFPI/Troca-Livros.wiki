@@ -14,10 +14,10 @@
 </thead>
 <tbody>
 <tr>
-<td>04/10/2021</td>
+<td>24/03/2022</td>
 <td>0.1</td>
 <td>Planejamento da 1ª Iteração</td>
-<td></td>
+<td>João Victor</td>
 
 </tr>
 <tr>
@@ -94,11 +94,11 @@
 <tbody>
 <tr>
 <td>Data de início</td>
-<td></td>
+<td>24/03/2022</td>
 </tr>
 <tr>
 <td>Data de término</td>
-<td></td>
+<td>05/04/2022</td>
 </tr>
 <tr>
 <td>Total de pontos</td>
@@ -106,11 +106,11 @@
 </tr>
 <tr>
 <td>Duração</td>
-<td></td>
+<td>12 dias</td>
 </tr>
 <tr>
 <td>Líder</td>
-<td><a href=""></a></td>
+<td><a href="github.com/VictorAndradeXD"></a>João Victor</td>
 </tr>
 </tbody>
 </table>
@@ -129,13 +129,17 @@
 <tbody>
 <tr>
 <td>Desenvolvedor e Avaliador</td>
-<td><a href=""></a></td>
+<td><a href="github.com/VictorAndradeXD"></a>João Victor</td>
 </tr>
 <tr>
 </tr>
 <tr>
 <td>Desenvolvedor e Avaliador</td>
-<td><a href=""></a></td>
+<td><a href="https://github.com/meloneng"></a>Gabriel Sousa</td>
+</tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/node-23"></a>Matheus Vinicius</td>
+<tr>
 </tr>
 
 </tbody>
