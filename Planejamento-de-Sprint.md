@@ -1,6 +1,6 @@
 ### Atalhos:
 
-[1ª Iteração](https://github.com/ES2-UFPI/Troca-Livros/wiki/Planejamento-de-Sprint#1iteracao)
+[1ª Iteração](https://github.com/ES2-UFPI/Troca-Livros/wiki/Planejamento-de-Sprint#Primeira)
 
 ### Histórico de revisões deste documento
 
@@ -19,8 +19,11 @@
 </table>
 
 ***
+<a name = "Primeira">
 
 # 1ª Iteração
+
+</a>
 
 ## Informações do Sprint
 
