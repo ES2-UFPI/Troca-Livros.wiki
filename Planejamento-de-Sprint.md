@@ -8,6 +8,7 @@
 ### Histórico de revisões deste documento
 
 <table>
+
 <thead>
 <tr><th>Data</th><th>Vers&atilde;o</th><th>Descri&ccedil;&atilde;o</th><th>Ator</th></tr>
 </thead>
@@ -18,61 +19,6 @@
 <td>Planejamento da 1ª Iteração</td>
 <td>João Victor</td>
 
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-
-</tr>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-
-</tr>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-
-</tr>
-
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-
-</tr>
 </table>
 
 ***
