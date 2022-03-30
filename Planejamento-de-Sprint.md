@@ -186,46 +186,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    -
+                    3
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="">
-                        -
-                    </a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    -
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href=""></a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Não
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    -
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    -
+                    Criar tela de login
                 </p>
             </td>
             <td valign="top">
@@ -237,12 +203,12 @@
             </td>
             <td valign="top">
                 <p>
-                    -
+                    10
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href=""></a>
+                    <a href="https://github.com/node-23">Matheus Vinicius</a>
                 </p>
             </td>
             <td valign="top">
@@ -254,12 +220,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    -
+                    4
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Criar tela de cadastro
                 </p>
             </td>
             <td valign="top">
@@ -271,12 +237,12 @@
             </td>
             <td valign="top">
                 <p>
-                    -
+                    10
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href=""></a>
+                    <a href="https://github.com/node-23">Matheus Vinicius</a>
                 </p>
             </td>
             <td valign="top">
@@ -288,12 +254,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    -
+                    22
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Modelar o Banco de Dados
                 </p>
             </td>
             <td valign="top">
@@ -305,48 +271,12 @@
             </td>
             <td valign="top">
                 <p>
-                    -
+                    15
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href=""></a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Não
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    -
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    -
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a
-                        href=""
-                    >
-                        -
-                    </a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    -
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href=""></a>
+                    <a href="github.com/VictorAndradeXD">João Victor</a>
                 </p>
             </td>
             <td valign="top">
@@ -358,12 +288,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    -
+                    23
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Criar migrations de usuário
                 </p>
             </td>
             <td valign="top">
@@ -375,12 +305,80 @@
             </td>
             <td valign="top">
                 <p>
-                    -
+                    5
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href=""></a>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    23
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar rota de login para receber dados do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    23
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar rota de login que responda o status do login
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="">
+                        -
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
                 </p>
             </td>
             <td valign="top">
