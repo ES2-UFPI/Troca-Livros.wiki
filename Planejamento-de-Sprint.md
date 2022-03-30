@@ -1,5 +1,5 @@
 ### Atalhos:
-***
+
 [1ª Iteração]()
 
 [2ª Iteração]()
@@ -7,7 +7,6 @@
 [3ª Iteração]()
 ### Histórico de revisões deste documento
 
-***
 <table>
 <thead>
 <tr><th>Data</th><th>Vers&atilde;o</th><th>Descri&ccedil;&atilde;o</th><th>Ator</th></tr>
@@ -76,13 +75,11 @@
 </tr>
 </table>
 
-### 1ª Iteração
-
 ***
 
-### Informações do Sprint
+# 1ª Iteração
 
-***
+## Informações do Sprint
 
 <table role="table">
 <thead>
@@ -117,8 +114,6 @@
 
 ### Papéis
 
-***
-
 <table role="table">
 <thead>
 <tr>
@@ -145,9 +140,9 @@
 </tbody>
 </table>
 
-### História Planejada Do Sprint
-
 ***
+
+## História Planejada Do Sprint
 
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
@@ -389,8 +384,11 @@
         </tr>
     </tbody>
 </table>
-### Avaliação de Desempenho
+
 ***
+
+## Avaliação de Desempenho
+
 <table border="1" cellspacing="0" cellpadding="0">
     <tbody>
         <tr>
@@ -413,7 +411,7 @@
         <tr>
             <td valign="top">
                 <p>
-                    <a href=""></a>
+                    <a href="">-</a>
                 </p>
             </td>
             <td valign="top">
@@ -430,7 +428,24 @@
         <tr>
             <td valign="top">
                 <p>
-                    <a href=""></a>
+                    <a href="">-</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    -
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="">-</a>
                 </p>
             </td>
             <td valign="top">
@@ -447,24 +462,25 @@
     </tbody>
 </table>
 
-### Sprint Review
 ***
-Planejado
-* 
-* 
-* 
 
-Implementado
-* 
+## Sprint Review
 
-### Sprint Retrospective
+<strong>Planejado:</strong>
+
+<br>
+
+<strong>Implementado:</strong>
+
 ***
-Problemas:
-* 
-* 
 
-Ações:
-* 
+## Sprint Retrospective
+
+<strong>Problemas:</strong>
+
+<br>
+
+<strong>Ações:</strong>
 
 ***
 
