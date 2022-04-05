@@ -256,7 +256,7 @@
             </td>
             <td valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -290,7 +290,7 @@
             </td>
             <td valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
