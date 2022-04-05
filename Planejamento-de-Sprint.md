@@ -357,12 +357,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    <a href="">-</a>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/wiki/github.com/VictorAndradeXD">João Victor</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Executou suas atividades
                 </p>
             </td>
             <td width="91" valign="top">
@@ -374,12 +374,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    <a href="">-</a>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Executou suas atividades
                 </p>
             </td>
             <td width="91" valign="top">
@@ -391,12 +391,12 @@
         <tr>
             <td valign="top">
                 <p>
-                    <a href="">-</a>
+                    <a href="https://github.com/node-23">Matheus Vinicius</a>
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    -
+                    Executou suas atividades
                 </p>
             </td>
             <td width="91" valign="top">
@@ -414,9 +414,17 @@
 
 <strong>Planejado:</strong>
 
+- Criar telas inicial, de login e cadastro
+- Criar migrations para o banco de dados
+- Criar rotas para comunicação entre o cliente->servidor e servidor->banco de dados
+
 <br>
 
 <strong>Implementado:</strong>
+
+- Criada tela inicial
+- Criada migration para tabela de usuários
+- Criada rota de comunicação entre cliente->servidor
 
 ***
 
@@ -424,9 +432,14 @@
 
 <strong>Problemas:</strong>
 
+- Dificuldades com a tecnologia usada, todos os integrantes do grupo eram inexperientes nas tecnologias escolhidas
+- Problemas na organização do sprint e divisão das issues
+
 <br>
 
 <strong>Ações:</strong>
+
+- Já tendo melhor conhecimento das tecnologias, focar em melhor coordenar as ações da equipe
 
 ***
 
