@@ -1,6 +1,8 @@
 ### Atalhos:
 
 [1ª Iteração](https://github.com/ES2-UFPI/Troca-Livros/wiki/Planejamento-de-Sprint#Primeira)
+<br>
+[2ª Iteração](https://github.com/ES2-UFPI/Troca-Livros/wiki/Planejamento-de-Sprint#Segunda)
 
 ### Histórico de revisões deste documento
 
@@ -15,6 +17,12 @@
 <td>0.1</td>
 <td>Planejamento da 1ª Iteração</td>
 <td>João Victor</td>
+<tr>
+<td>14/04/2022</td>
+<td>0.1</td>
+<td>Planejamento da 2ª Iteração</td>
+<td>Gabriel Rodrigues</td>
+</tr>
 
 </table>
 
@@ -70,16 +78,14 @@
 <tbody>
 <tr>
 <td>Desenvolvedor e Avaliador</td>
-<td><a href="github.com/VictorAndradeXD"></a>João Victor</td>
-</tr>
-<tr>
+<td><a href="github.com/VictorAndradeXD">João Victor</a></td>
 </tr>
 <tr>
 <td>Desenvolvedor e Avaliador</td>
-<td><a href="https://github.com/meloneng"></a>Gabriel Sousa</td>
+<td><a href="https://github.com/meloneng">Gabriel Sousa</a></td>
 </tr>
 <td>Desenvolvedor e Avaliador</td>
-<td><a href="https://github.com/node-23"></a>Matheus Vinicius</td>
+<td><a href="https://github.com/node-23">Matheus Vinicius</a></td>
 <tr>
 </tr>
 
@@ -443,3 +449,314 @@
 
 ***
 
+<a name = "Segunda">
+
+# 2ª Iteração
+
+</a>
+
+## Informações do Sprint
+
+<table role="table">
+<thead>
+<tr>
+<th>Descrição</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data de início</td>
+<td>14/04/2022</td>
+</tr>
+<tr>
+<td>Data de término</td>
+<td>05/04/2022</td>
+</tr>
+<tr>
+<td>Total de pontos</td>
+<td>50</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>12 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="github.com/meloneng"></a>Gabriel Rodrigues</td>
+</tr>
+</tbody>
+</table>
+
+### Papéis
+
+<table role="table">
+<thead>
+<tr>
+<th>Papel</th>
+<th>Nome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="github.com/VictorAndradeXD">João Victor</a></td>
+</tr>
+<tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/meloneng">Gabriel Sousa</a></td>
+</tr>
+<td>Desenvolvedor e Avaliador</td>
+<td><a href="https://github.com/node-23">Matheus Vinicius</a></td>
+<tr>
+</tr>
+
+</tbody>
+</table>
+
+***
+
+## História Planejada Do Sprint
+
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Item do PB</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Atividade</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Issue</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Pontos</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Responsável</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Finalizado</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    3
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar tela de login
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/5">
+                        #5
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    10
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/node-23">Matheus Vinicius</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    4
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar tela de cadastro
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/6">
+                        #6
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    10
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/node-23">Matheus Vinicius</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    22
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Modelar o Banco de Dados
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/7">
+                        #7
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    15
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="github.com/VictorAndradeXD">João Victor</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    23
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar migrations de usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/8">
+                        #8
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    23
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar rota de login para receber dados do usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/9">
+                        #9
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Sim
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    23
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar rota de login que responda o status do login
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/10">
+                        #10
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+***
