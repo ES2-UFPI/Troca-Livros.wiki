@@ -555,18 +555,120 @@
         <tr>
             <td valign="top">
                 <p>
-                    3
+                    16
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    Criar tela de login
+                    Adicionar livro no perfil de um usuário
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/5">
-                        #5
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/13">
+                        #13
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    17
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Excluir um livro da lista de livros de um usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/14">
+                        #14
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    18
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Listar os livros de um usuário
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/15">
+                        #15
+                    </a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    5
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Não
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    7
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Criar uma publicação de troca de livros
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/16">
+                        #16
                     </a>
                 </p>
             </td>
@@ -589,18 +691,18 @@
         <tr>
             <td valign="top">
                 <p>
-                    4
+                    8
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    Criar tela de cadastro
+                    Mostra as publicações na mesma região de um usuário
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/6">
-                        #6
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/17">
+                        #17
                     </a>
                 </p>
             </td>
@@ -623,120 +725,18 @@
         <tr>
             <td valign="top">
                 <p>
-                    22
+                    10
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    Modelar o Banco de Dados
+                    Exclui uma publicação antes criada
                 </p>
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/7">
-                        #7
-                    </a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    15
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="github.com/VictorAndradeXD">João Victor</a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Não
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    23
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Criar migrations de usuário
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/8">
-                        #8
-                    </a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    5
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Sim
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    23
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Criar rota de login para receber dados do usuário
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/9">
-                        #9
-                    </a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    5
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Sim
-                </p>
-            </td>
-        </tr>
-        <tr>
-            <td valign="top">
-                <p>
-                    23
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    Criar rota de login que responda o status do login
-                </p>
-            </td>
-            <td valign="top">
-                <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/10">
-                        #10
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/18">
+                        #18
                     </a>
                 </p>
             </td>
