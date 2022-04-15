@@ -565,8 +565,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/13">
-                        #13
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/15">
+                        #15
                     </a>
                 </p>
             </td>
@@ -599,8 +599,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/14">
-                        #14
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/16">
+                        #16
                     </a>
                 </p>
             </td>
@@ -633,8 +633,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/15">
-                        #15
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/17">
+                        #17
                     </a>
                 </p>
             </td>
@@ -667,8 +667,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/16">
-                        #16
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/19">
+                        #19
                     </a>
                 </p>
             </td>
@@ -701,8 +701,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/17">
-                        #17
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/20">
+                        #20
                     </a>
                 </p>
             </td>
@@ -735,8 +735,8 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/18">
-                        #18
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/issues/21">
+                        #21
                     </a>
                 </p>
             </td>
