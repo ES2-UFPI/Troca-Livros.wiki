@@ -471,15 +471,15 @@
 </tr>
 <tr>
 <td>Data de término</td>
-<td>05/04/2022</td>
+<td>03/05/2022</td>
 </tr>
 <tr>
 <td>Total de pontos</td>
-<td>50</td>
+<td>40</td>
 </tr>
 <tr>
 <td>Duração</td>
-<td>12 dias</td>
+<td>19 dias</td>
 </tr>
 <tr>
 <td>Líder</td>
