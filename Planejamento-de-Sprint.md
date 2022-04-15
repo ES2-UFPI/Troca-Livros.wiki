@@ -747,7 +747,7 @@
             </td>
             <td valign="top">
                 <p>
-                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                    <a href="github.com/VictorAndradeXD">João Victor</a>
                 </p>
             </td>
             <td valign="top">
