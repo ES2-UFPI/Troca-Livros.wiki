@@ -582,7 +582,7 @@
             </td>
             <td valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -616,7 +616,7 @@
             </td>
             <td valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -650,7 +650,7 @@
             </td>
             <td valign="top">
                 <p>
-                    Não
+                    Sim
                 </p>
             </td>
         </tr>
@@ -760,3 +760,102 @@
 </table>
 
 ***
+## Avaliação de Desempenho
+
+<table border="1" cellspacing="0" cellpadding="0">
+    <tbody>
+        <tr>
+            <td valign="top">
+                <p align="center">
+                    <strong>Membro</strong>
+                </p>
+            </td>
+            <td valign="top">
+                <p align="center">
+                    <strong>Desempenho</strong>
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p align="center">
+                    <strong>Avaliação</strong>
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/ES2-UFPI/Troca-Livros/wiki/github.com/VictorAndradeXD">João Victor</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou suas atividades
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/meloneng">Gabriel Sousa</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou suas atividades
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+        <tr>
+            <td valign="top">
+                <p>
+                    <a href="https://github.com/node-23">Matheus Vinicius</a>
+                </p>
+            </td>
+            <td valign="top">
+                <p>
+                    Executou suas atividades
+                </p>
+            </td>
+            <td width="91" valign="top">
+                <p>
+                    1.0
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+***
+
+## Sprint Review
+
+<string>Planejado:</strong>
+- Criar rotas de informações do usuário e de livros
+- Criar telas de publicações de livros
+- Criar rotas com informações de publicações
+
+<br>
+
+<strong> implementado:
+- Criada rotas de informações do usuário e de livros
+- Criada tela de login(fix) registro de dados do usuário e de registro de dados do login
+
+***
+
+## Sprint Retrospective
+<strong>Problemas:</strong>
+- Durante a sprint encontramos funcionalidades (telas) extras para serem implementadas.
+- Ainda alguns problemas com as tecnologias.
+
+<strong>Ações:</strong>
+- Cuidar para melhor planejar para futuros problemas e adicionais que podem vir a aparecer durante uma sprint
