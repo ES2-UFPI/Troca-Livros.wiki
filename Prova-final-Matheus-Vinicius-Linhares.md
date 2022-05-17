@@ -1,4 +1,8 @@
-# Implementação tela de posts do aplicativo ([Issue #36: Criar tela de Home](https://github.com/ES2-UFPI/Troca-Livros/issues/36))
+# Implementação tela de posts do aplicativo 
+
+[Issue #36: Criar tela de Home](https://github.com/ES2-UFPI/Troca-Livros/issues/36)
+
+[Pull Request #46: Home view created](https://github.com/ES2-UFPI/Troca-Livros/pull/46)
 
 Nessa tela é exibido ao usuário todos as propostas de trocas disponíveis. É possivel navegar entre os posts arrastando a tela para os lados. Para fazer alguma proposta basta clicar no botão "TROCAR", assim, um popup aparece mostrando os livros disponíveis do usuário para que ele escolha qual vai ser proposto para a troca. Por fim, basta clicar no botão "PROPOR" para propor a troca o clicar fora do popup para cancelar.
 
